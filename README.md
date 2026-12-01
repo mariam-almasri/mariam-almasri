@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Mariam! 👋
 
-<!--
-**mariam-almasri/mariam-almasri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Graduate | Master's Student | Aspiring Cybersecurity Analyst
+I'm a Computer Science graduate from Lebanese University and currently pursuing my Master's studies (M1) at the same university, with an interest in specializing in Cybersecurity during M2.
 
-Here are some ideas to get you started:
+I'm particularly interested in Blue Team operations, Security Operations (SOC), Network Security, and Digital Forensics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently developing my skills through structured cybersecurity training, hands-on labs, and personal projects.
+
+---
+
+## 🔐Cybersecurity Interests
+
+- Security Operations & Incident Response
+- Blue Team Operations
+- Network Security & Traffic Analysis
+- Digital Forensics
+- Threat Intelligence
+- Vulnerability Assessment
+
+## 🛠️Technical skills
+
+- **Operating Systems:** Linux, Windows
+- **Programming:** C, C++, Java, Python, JavaScript
+- **Databases:** SQL, MySQL
+- **Cybersecurity:** Information Security Fundamentals, Network Analysis, Security Investigations
+
+## 🧪Practical Learning
+
+- CyberDefenders hands-on investigations
+- Security analysis and technical reporting
+- Linux and Windows security fundamentals
+- Personal cybersecurity projects
+
+## 📂Featured Projects
+
+Coming soon! I'm building a portfolio of cybersecurity investigations, tools, and practical projects.
+
+## 🎓Education
+
+**Master's Degree in Cybersecurity** (In Progress)  
+Lebanese University
+
+**Bachelor's Degree in Computer Science**  
+Lebanese University
+
+## 📫Connect With Me
+
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/mariam-almasri/)
+- **GitHub:** [My GitHub Profile](https://github.com/mariam-almasri)
